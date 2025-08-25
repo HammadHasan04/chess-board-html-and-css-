@@ -1,0 +1,55 @@
+/* This applies to all elements on the page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+table {
+  border: 2px solid rgb(18, 17, 17);
+  /* width: 600px; */
+  height: 500px;
+  margin: auto;
+  border-spacing: 0cap;
+  font-size: 30px;
+  text-align: center;
+  /* border-collapse: collapse; */
+}
+.black{
+    background-color:rgb(57, 50, 50);
+    width: 50px;
+    border: 1px solid black;
+   
+}
+.white
+{
+    /* color: #FFFF; */
+    background-color: aliceblue;
+    border: 1px solid black;
+       width: 50px;
+      
+
+}
+ th{
+       width: 20px;
+    background-color: #3A3A3A;
+     color: aliceblue;
+
+       
+       
+ }
+ .lastrowandfirst
+ {
+   
+    height: 20px;
+    background-color: #3A3A3A;
+    color: aliceblue;
+    
+ }
+ .roght
+ {
+    height: 50px;
+    width: 20px;
+    background-color: #3A3A3A;
+ }
